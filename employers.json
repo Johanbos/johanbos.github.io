@@ -1,5 +1,16 @@
 [
     {
+        "started": "2025-12-01",
+        "title": "De Groot en Slot",
+        "description": "Back in a small team, working across a broad range of software development disciplines and connecting technology with the needs of the business.",
+        "labels": [
+            "On-premise",
+            "C#",
+            "Domain-Driven Design (DDD)",
+            "SQL"
+        ]
+    },
+    {
         "started": "2023-01-01",
         "title": "Snelstart (Infra & Compliance)",
         "reference": "https://www.snelstart.nl",
@@ -13,7 +24,8 @@
             "PSD2",
             "Microsoft",
             "Auth0 / Okta"
-        ]
+        ],
+        "ended": "2025-11-30"
     },
     {
         "started": "2020-02-01",
@@ -27,8 +39,10 @@
             "Angular/RxJS",
             "Kusto / Data Explorer",
             "Auth0 / Okta"
-        ]
-    },{
+        ],
+        "ended": "2022-12-31"
+    },
+    {
         "started": "2011-02-01",
         "ended": "2020-01-31",
         "title": "Vacanceselect",
