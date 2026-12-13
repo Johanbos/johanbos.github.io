@@ -1,38 +1,22 @@
 [
   {
-    "title": "Working in teams",
+    "title": "Agile working / Continuous Integration / DevOps",
     "passion": 5
-  },
-  {
-    "title": "Microsoft Azure",
-    "passion": 5
-  },
-  {
-    "title": "Security",
-    "passion": 5
-  },
-  {
-    "title": "Agile frameworks",
-    "passion": 4
-  },
-  {
-    "title": "Continuous Integration / DevOps",
-    "passion": 4
-  },
-  {
-    "title": "Compliance",
-    "passion": 3
-  },
-  {
-    "title": "Databases (mssql)",
-    "passion": 3
   },
   {
     "title": "Large Language models (AI)",
+    "passion": 5
+  },
+  {
+    "title": "Domain Modeling",
+    "passion": 4
+  },
+  {
+    "title": "Microsoft Azure",
     "passion": 3
   },
   {
-    "title": "Data Science / Machine Learning",
-    "passion": 2
+    "title": "Security",
+    "passion": 3
   }
 ]
