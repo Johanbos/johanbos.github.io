@@ -4,7 +4,7 @@
     "passion": 5
   },
   {
-    "title": "Large Language models (AI)",
+    "title": "Agentic AI",
     "passion": 5
   },
   {
@@ -17,6 +17,10 @@
   },
   {
     "title": "Security",
+    "passion": 3
+  },
+  {
+    "title": "Digital Independence & Self-Hosting",
     "passion": 3
   }
 ]
